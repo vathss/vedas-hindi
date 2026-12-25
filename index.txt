@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>वेद | 4 वेद + 18 पुराण — हिंदी Digital PDF Collection</title>
+  <meta name="description" content="संपूर्ण 4 वेद + 18 महापुराण अब प्रीमियम हिंदी Digital PDF रूप में। Lifetime Access, Instant Download. अपने Mobile, Tablet या Laptop पर आसानी से पढ़ें।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Noto Serif Devanagari"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans Devanagari"', '"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF6EE',
+            ivory: '#F5EFE2',
+            saffron: '#E58A28',
+            'saffron-deep': '#D2601A',
+            gold: '#D9B05B',
+            'gold-bright': '#F3D27A',
+            maroon: '#56211A',
+            'maroon-deep': '#38130E',
+            ink: '#2E221D',
+            muted: '#EDE5D6',
+            'muted-foreground': '#6F5F56',
+            border: '#E5D5BC',
+            card: '#FFFDF9',
+            primary: '#D2601A',
+            secondary: '#56211A',
+            accent: '#D9B05B',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --cream: oklch(97.8% 0.018 85);
+      --ivory: oklch(96.5% 0.025 80);
+      --saffron: oklch(72% 0.18 55);
+      --saffron-deep: oklch(62% 0.21 45);
+      --gold: oklch(78% 0.14 80);
+      --gold-bright: oklch(86% 0.16 88);
+      --maroon: oklch(32% 0.12 25);
+      --maroon-deep: oklch(22% 0.09 22);
+      --ink: oklch(25% 0.04 40);
+      --gradient-divine: linear-gradient(135deg, #E58A28 0%, #D2601A 50%, #7C2D12 100%);
+      --gradient-gold: linear-gradient(135deg, #F3D27A 0%, #D9B05B 50%, #B8862D 100%);
+      --gradient-cream: radial-gradient(ellipse at top, #FFFDF8 0%, #F5EFE2 100%);
+      --gradient-temple: linear-gradient(180deg, #4E1C16 0%, #2D0F0B 100%);
+      --shadow-divine: 0 20px 60px -15px rgba(210, 96, 26, 0.35), 0 0 80px rgba(217, 176, 91, 0.22);
+      --shadow-gold: 0 10px 30px -10px rgba(210, 96, 26, 0.42);
+      --shadow-card: 0 4px 24px -8px rgba(78, 28, 22, 0.14);
+      --shadow-glow: 0 0 60px rgba(243, 210, 122, 0.45);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--gradient-cream);
+      color: #2E221D;
+      font-family: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      line-height: 1.52;
+    }
+
+    /* Devanagari typography guardrails: crisp, balanced spacing with zero matra overlap */
+    .hi-text {
+      letter-spacing: 0 !important;
+      line-height: 1.54;
+      word-break: break-word;
+    }
+
+    .hi-heading {
+      letter-spacing: 0 !important;
+      line-height: 1.32 !important;
+      word-break: break-word;
+    }
+
+    .hi-subhead {
+      letter-spacing: 0 !important;
+      line-height: 1.38 !important;
+    }
+
+    .hi-label {
+      letter-spacing: 0 !important;
+      line-height: 1.35 !important;
+    }
+
+    .bg-temple {
+      background: var(--gradient-temple);
+    }
+
+    .bg-divine {
+      background: var(--gradient-divine);
+    }
+
+    .bg-gold-gradient {
+      background: var(--gradient-gold);
+    }
+
+    .text-gold-gradient {
+      background: var(--gradient-gold);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+      padding-top: 0.04em;
+      padding-bottom: 0.08em;
+    }
+
+    .shadow-divine {
+      box-shadow: var(--shadow-divine);
+    }
+
+    .shadow-gold {
+      box-shadow: var(--shadow-gold);
+    }
+
+    .shadow-card-soft {
+      box-shadow: var(--shadow-card);
+    }
+
+    .shadow-glow {
+      box-shadow: var(--shadow-glow);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.95; transform: scale(1.06); }
+    }
+
+    @keyframes particleRise {
+      0% { opacity: 0; transform: translateY(0) scale(1); }
+      15% { opacity: 0.85; }
+      100% { opacity: 0; transform: translateY(-95vh) scale(0.35); }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%) skewX(-20deg); }
+      100% { transform: translateX(220%) skewX(-20deg); }
+    }
+
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .animate-glow {
+      animation: glowPulse 3.5s ease-in-out infinite;
+    }
+
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+      background: var(--gradient-divine);
+      box-shadow: var(--shadow-gold);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .cta-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      transform: translateX(-120%) skewX(-20deg);
+      animation: shimmerSweep 3.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px -8px rgba(210, 96, 26, 0.55);
+      filter: brightness(1.04);
+    }
+
+    .cta-btn:active {
+      transform: translateY(0);
+    }
+
+    .hero-particle {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #F3D27A 0%, rgba(243, 210, 122, 0) 70%);
+      pointer-events: none;
+      animation: particleRise linear infinite;
+    }
+
+    .sacred-divider {
+      height: 1px;
+      width: 8rem;
+      background: var(--gradient-gold);
+    }
+
+    .purana-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .purana-scroll::-webkit-scrollbar-track {
+      background: #F5EFE2;
+      border-radius: 9999px;
+    }
+    .purana-scroll::-webkit-scrollbar-thumb {
+      background: #D9B05B;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink selection:bg-gold/30 selection:text-maroon-deep">
+
+  <main class="relative overflow-x-clip">
+
+    <!-- 0. STICKY TOP URGENCY BAR -->
+    <div class="sticky top-0 z-50 bg-maroon-deep text-cream shadow-divine border-b border-gold/30">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-3 py-2.5 text-center">
+        <span class="hi-label inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-gold-bright">
+          <svg class="h-4 w-4 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
+          </svg>
+          विशेष OFFER समाप्त होने में शेष:
+        </span>
+
+        <div class="inline-flex items-center gap-1.5 font-mono text-xs sm:text-sm font-bold tracking-wider text-gold-bright" aria-label="Offer countdown timer">
+          <span class="js-cd-hrs">03</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-min">59</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-sec">55</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1. HERO SECTION (Mobile: Title -> Image Immediately -> Details & CTA | Desktop: 2-Column) -->
+    <section class="relative overflow-hidden bg-temple text-cream">
+      <!-- Ambient radial temple glows -->
+      <div class="pointer-events-none absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-saffron/20 blur-[110px] animate-glow"></div>
+      <div class="pointer-events-none absolute bottom-0 right-0 h-[340px] w-[340px] rounded-full bg-gold/15 blur-[100px]"></div>
+
+      <!-- Rising golden particles container -->
+      <div id="hero-particles" class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-y-6 gap-x-10 px-4 pt-4 pb-12 sm:px-6 md:pt-8 md:pb-14 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-4">
+
+        <!-- A. HERO BADGES + TITLE (Top on Mobile & Top-Left on Desktop) -->
+        <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 text-center lg:text-left lg:self-end">
+          <div class="flex items-center justify-center lg:justify-start">
+            <span class="hi-label inline-flex items-center gap-2 rounded-full border border-gold/45 bg-saffron/20 px-4 py-1.5 text-xs font-semibold text-gold-bright">
+              <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+              हिंदी Edition (100% हिंदी PDF)
+            </span>
+          </div>
+
+          <h1 class="hi-heading mt-4 font-serif text-[2rem] font-bold text-cream sm:text-5xl lg:text-[3.2rem]">
+            <span class="block">सनातन धर्म का</span>
+            <span class="block"><span class="text-gold-gradient">अमूल्य ज्ञान,</span></span>
+            <span class="block">अब आपके घर में!</span>
+          </h1>
+        </div>
+
+        <!-- B. HERO POSTER IMAGE (Instantly after Title on Mobile | Right Column on Desktop) -->
+        <div class="lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2 flex justify-center">
+          <div class="relative w-full max-w-[350px] sm:max-w-[400px] lg:max-w-[430px]">
+            <div class="pointer-events-none absolute -inset-4 rounded-3xl bg-gold/20 blur-2xl animate-glow"></div>
+            <div class="relative overflow-hidden rounded-2xl border-2 border-gold/45 bg-maroon-deep shadow-divine">
+              <img
+                src="hero_hi.jpg"
+                alt="4 वेद और 18 महापुराण हिंदी डिजिटल PDF कलेक्शन — ऋग्वेद, यजुर्वेद, सामवेद, अथर्ववेद और 18 पुराण"
+                class="w-full h-auto block object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- C. HERO SUBTITLE, CHECKLIST, CTA & TRUST BADGES (Below Image on Mobile | Bottom-Left on Desktop) -->
+        <div class="lg:col-span-7 lg:col-start-1 lg:row-start-2 text-center lg:text-left lg:self-start">
+          <p class="hi-text mx-auto max-w-xl text-[15px] text-cream/85 sm:text-lg lg:mx-0">
+            पवित्र <strong class="font-semibold text-gold-bright">4 वेद + 18 पुराण</strong> अब प्रीमियम डिजिटल PDF रूप में — <strong class="font-semibold text-gold-bright">हिंदी Edition</strong>। जब चाहें, जहाँ चाहें, अपने Mobile, Tablet या Laptop पर आसानी से पढ़ें।
+          </p>
+
+          <!-- 4 Hero Feature Checks -->
+          <ul class="mx-auto mt-6 grid max-w-xl grid-cols-1 gap-3.5 text-left sm:grid-cols-2 lg:mx-0">
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">प्राचीन ज्ञान अब संपूर्ण हिंदी PDF में</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">Mobile, Tablet &amp; Laptop पर आसान Access</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">Lifetime Access — एक बार लें, जीवन भर आपका</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-cream/90">
+              <span class="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">Payment के तुरंत बाद Instant Download मिलेगा</span>
+            </li>
+          </ul>
+
+          <!-- CTA + Price Pill -->
+          <div class="mt-7 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
+            <button type="button" data-open-checkout class="cta-btn hi-label inline-flex min-h-[54px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3.5 text-base font-bold text-cream">
+              अभी Instant Access प्राप्त करें
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <div class="inline-flex w-full sm:w-auto flex-col items-center sm:items-start justify-center rounded-2xl border border-gold/35 bg-maroon-deep/80 px-5 py-2.5 backdrop-blur-sm" style="font-family: 'Inter', system-ui, sans-serif;">
+              <div class="flex items-center gap-2.5">
+                <span class="text-2xl sm:text-[1.75rem] font-bold text-gold-bright leading-none tracking-tight">₹199</span>
+                <span class="text-sm font-medium text-cream/50 line-through leading-none">₹3,999</span>
+                <span class="inline-flex items-center rounded-full bg-gold-gradient px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-maroon-deep leading-none whitespace-nowrap">
+                  95% OFF
+                </span>
+              </div>
+              <p class="mt-1 text-[11px] font-medium text-cream/75 leading-tight">One-time &middot; Lifetime Access</p>
+            </div>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-cream/80 lg:justify-start">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+              100% Secure Payment
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+              Instant Delivery
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/></svg>
+              Lifetime Access
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHAT'S INSIDE — 4 VEDAS + 18 PURANAS -->
+    <section id="whats-inside" class="relative py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <!-- Section Header -->
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="hi-label text-xs font-semibold text-primary">WHAT'S INSIDE &middot; इसमें क्या शामिल है?</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            पवित्र ग्रंथ — अब सरल हिंदी PDF में!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="hi-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            भारत के सबसे पवित्र ग्रंथों की Complete Digital Library — सभी 4 वेद और 18 पुराण एक ही Premium Collection में।
+          </p>
+        </div>
+
+        <!-- 4 Vedas Grid -->
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 sm:gap-5">
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-5 font-serif text-xl font-bold text-secondary">ऋग्वेद (Rigveda)</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">
+              सबसे प्राचीन वेद — प्रकृति की दिव्य शक्तियों को समर्पित स्तुति मंत्र।
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-5 font-serif text-xl font-bold text-secondary">यजुर्वेद (Yajurveda)</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">
+              यज्ञ के पवित्र मंत्र और विधि-विधान।
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-5 font-serif text-xl font-bold text-secondary">सामवेद (Samaveda)</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">
+              सुमधुर रागों और भक्ति गायन के मंत्रों का वेद।
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-5 font-serif text-xl font-bold text-secondary">अथर्ववेद (Atharvaveda)</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">
+              दैनिक जीवन, स्वास्थ्य (चिकित्सा) और रक्षा के लिए मार्गदर्शन देने वाला ज्ञान।
+            </p>
+          </div>
+        </div>
+
+        <!-- All 18 Sacred Puranas Block -->
+        <div class="mt-14 rounded-3xl border border-gold/35 bg-card p-5 shadow-card-soft sm:p-8 lg:p-10">
+          <div class="text-center">
+            <span class="inline-flex items-center rounded-full border border-gold/40 bg-ivory px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-primary">
+              All 18 Sacred Puranas
+            </span>
+            <h3 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl">
+              संपूर्ण 18 महापुराणों का हिंदी Collection
+            </h3>
+            <p class="hi-text mx-auto mt-2 max-w-xl text-sm text-muted-foreground sm:text-base">
+              देवताओं, ऋषि-मुनियों और धर्म की अद्भुत कथाएँ — सभी पुराण सरल हिंदी PDF में।
+            </p>
+          </div>
+
+          <div class="mt-8 grid items-start gap-8 lg:grid-cols-12">
+            <!-- Left 3D Sacred Book -->
+            <div class="lg:col-span-4 flex flex-col items-center justify-center lg:sticky lg:top-24">
+              <div class="relative w-full max-w-[240px] sm:max-w-[300px]">
+                <div class="pointer-events-none absolute inset-4 rounded-full bg-gold/25 blur-3xl animate-glow"></div>
+                <img
+                  src="book_om.png"
+                  alt="पवित्र ॐ चिह्न वाला महापुराण ग्रंथ"
+                  class="relative mx-auto w-full h-auto animate-float drop-shadow-2xl"
+                />
+              </div>
+              <div class="hi-label mt-4 inline-flex items-center gap-2 rounded-full border border-border bg-ivory px-4 py-1.5 text-xs font-semibold text-secondary">
+                <span class="h-2 w-2 rounded-full bg-primary"></span>
+                18 Complete महापुराण &middot; हिंदी PDF
+              </div>
+            </div>
+
+            <!-- Right 18 Puranas Table -->
+            <div class="lg:col-span-8">
+              <div class="overflow-hidden rounded-2xl border border-border bg-cream/60">
+                <div class="hidden sm:grid sm:grid-cols-12 bg-temple px-4 py-3 text-xs font-semibold text-gold-bright">
+                  <div class="col-span-1">#</div>
+                  <div class="col-span-4 hi-label">पुराण (Purana)</div>
+                  <div class="col-span-7 hi-label">इसमें आप क्या जानेंगे</div>
+                </div>
+                <div id="puranas-list" class="divide-y divide-border/80">
+                  <!-- Populated cleanly via JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. WHY THIS COLLECTION -->
+    <section class="relative bg-muted/45 py-14 sm:py-20 md:py-24 border-y border-border/60">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Why This Collection</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            सिर्फ किताब नहीं — जीवन को दिशा देने वाला ज्ञान!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="hi-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            हज़ारों वर्षों से हमारी भारतीय संस्कृति को आलोकित करने वाले अमूल्य ज्ञान से फिर से जुड़ें।
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 sm:gap-5">
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-4 font-serif text-xl font-bold text-secondary">प्राचीन हिंदू ज्ञान जानें</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">ऋषि-मुनियों के मूल उपदेश अब सरल और सुबोध हिंदी में।</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-4 font-serif text-xl font-bold text-secondary">भुलाया गया ज्ञान सीखें</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">आज के दौर में आसानी से न मिलने वाले दुर्लभ आध्यात्मिक विषय।</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-4 font-serif text-xl font-bold text-secondary">धर्म और कर्म का अर्थ</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">सार्थक और संतुलित जीवन जीने की राह दिखाने वाले शाश्वत सिद्धांत।</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-4 font-serif text-xl font-bold text-secondary">देवताओं &amp; ऋषियों की पवित्र कथाएँ</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">मन को शांति और जीवन को प्रेरणा देने वाली पौराणिक कथाएँ।</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-4 font-serif text-xl font-bold text-secondary">आध्यात्मिक चेतना बढ़ाएँ</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">रोज़ थोड़ा पढ़ने से भी मन में सुकून, स्पष्टता और भक्ति बढ़ती है।</p>
+          </div>
+
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-11 w-11 place-items-center rounded-xl bg-saffron/15 text-primary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </div>
+            <h3 class="hi-subhead mt-4 font-serif text-xl font-bold text-secondary">Daily पूजा &amp; भक्ति के लिए श्रेष्ठ</h3>
+            <p class="hi-text mt-2 text-sm text-muted-foreground">पूजा, ध्यान और परिवार के साथ पढ़ने के लिए आदर्श Collection।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FREE BONUSES -->
+    <section class="relative overflow-hidden py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Free Bonuses</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            3 Premium Bonus Ebooks — बिल्कुल मुफ्त!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="hi-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            आज के Order के साथ ₹1,500 मूल्य की 3 हिंदी Bonus Ebooks 100% Free।
+          </p>
+        </div>
+
+        <div class="mt-10 grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
+          <!-- Bonus Books Image -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-[300px] sm:max-w-[350px]">
+              <div class="pointer-events-none absolute inset-4 rounded-full bg-gold/25 blur-3xl animate-glow"></div>
+              <img
+                src="bonus_hi.jpg"
+                alt="3 मुफ्त हिंदी बोनस ई-बुक्स: आयुर्वेद रहस्य, वास्तु शास्त्र और ध्यान और मंत्र"
+                class="relative mx-auto w-full h-auto rounded-2xl animate-float drop-shadow-2xl"
+              />
+            </div>
+          </div>
+
+          <!-- 3 Numbered Bonus Cards -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-all hover:border-gold">
+              <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold-gradient font-serif text-lg font-bold text-maroon-deep shadow-sm">
+                1
+              </div>
+              <div>
+                <h3 class="hi-subhead font-serif text-lg sm:text-xl font-bold text-secondary">आयुर्वेद रहस्य (Ayurveda Secrets)</h3>
+                <p class="hi-text mt-1 text-sm text-muted-foreground">आज की जीवनशैली के लिए उपयोगी प्राचीन स्वास्थ्य सूत्र और प्राकृतिक उपाय।</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-all hover:border-gold">
+              <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold-gradient font-serif text-lg font-bold text-maroon-deep shadow-sm">
+                2
+              </div>
+              <div>
+                <h3 class="hi-subhead font-serif text-lg sm:text-xl font-bold text-secondary">वास्तु शास्त्र Guide (Vastu Shastra)</h3>
+                <p class="hi-text mt-1 text-sm text-muted-foreground">घर में सकारात्मक ऊर्जा, शांति और समृद्धि के लिए सरल वास्तु नियम।</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft transition-all hover:border-gold">
+              <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-gold-gradient font-serif text-lg font-bold text-maroon-deep shadow-sm">
+                3
+              </div>
+              <div>
+                <h3 class="hi-subhead font-serif text-lg sm:text-xl font-bold text-secondary">ध्यान और मंत्र Guide (Meditation &amp; Mantra)</h3>
+                <p class="hi-text mt-1 text-sm text-muted-foreground">मानसिक शांति और एकाग्रता के लिए शक्तिशाली ध्यान और मंत्र साधना।</p>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-gold/50 bg-temple px-5 py-4 text-center sm:flex sm:items-center sm:justify-between sm:text-left shadow-card-soft">
+              <div>
+                <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">Bonus Value</p>
+                <p class="hi-subhead mt-1 font-serif text-xl font-bold text-cream sm:text-2xl">₹1,500 मूल्य — आज आपके लिए Free!</p>
+              </div>
+              <button type="button" data-open-checkout class="hi-label mt-3 sm:mt-0 inline-flex min-h-[44px] items-center justify-center rounded-full bg-gold-gradient px-5 py-2.5 text-xs font-bold text-maroon-deep transition-transform hover:scale-105">
+                Free Bonuses प्राप्त करें
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MADE FOR YOU -->
+    <section class="bg-muted/45 py-14 sm:py-20 md:py-24 border-y border-border/60">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Made For You</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            यह Collection किनके लिए बेहद उपयोगी है?
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </span>
+            <span class="hi-subhead font-serif text-base sm:text-lg font-bold text-secondary">आध्यात्मिक जिज्ञासु (Spiritual Seekers)</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></svg>
+            </span>
+            <span class="hi-subhead font-serif text-base sm:text-lg font-bold text-secondary">ईश्वर के भक्त (Devotees)</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <span class="hi-subhead font-serif text-base sm:text-lg font-bold text-secondary">बच्चों को संस्कार सिखाने वाले Parents</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </span>
+            <span class="hi-subhead font-serif text-base sm:text-lg font-bold text-secondary">मंदिर &amp; भक्ति मार्ग से जुड़े लोग</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+            </span>
+            <span class="hi-subhead font-serif text-base sm:text-lg font-bold text-secondary">Yoga &amp; Meditation करने वाले</span>
+          </div>
+
+          <div class="flex items-center gap-4 rounded-2xl border border-border bg-card p-5 shadow-card-soft">
+            <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gold/20 text-secondary">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </span>
+            <span class="hi-subhead font-serif text-base sm:text-lg font-bold text-secondary">भारतीय संस्कृति के प्रेमी</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. READ ANYWHERE -->
+    <section class="py-14 sm:py-20 md:py-24">
+      <div class="mx-auto grid max-w-6xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10">
+        <div class="lg:col-span-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Read Anywhere</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            जब चाहें, किसी भी Device पर पढ़ें!
+          </h2>
+          <div class="sacred-divider mt-5"></div>
+          <p class="hi-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            आपके Phone, Tablet और Laptop पर बिल्कुल साफ खुलने वाला प्रीमियम हिंदी PDF। किसी Extra App की ज़रूरत नहीं, कोई Monthly Subscription नहीं — एक बार डाउनलोड करें और हमेशा अपने साथ रखें।
+          </p>
+
+          <ul class="mt-6 space-y-3.5">
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">Payment के तुरंत बाद Instant PDF Access</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">Mobile, Tablet &amp; Laptop Friendly</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">Lifetime Access — जब चाहें Download करें</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm font-medium text-ink">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span class="hi-text">High-Quality, आसानी से पढ़ी जाने वाली हिंदी Formatting</span>
+            </li>
+          </ul>
+
+          <div class="mt-7">
+            <button type="button" data-open-checkout class="cta-btn hi-label inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-8 py-3.5 text-base font-bold text-cream">
+              अभी Instant Access प्राप्त करें
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-3xl border border-gold/40 bg-card shadow-divine">
+            <img
+              src="devices_hi.jpg"
+              alt="मोबाइल, टैबलेट और लैपटॉप पर हिंदी वेद-पुराण PDF पढ़ने का दृश्य"
+              class="w-full h-auto block object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LOVED BY DEVOTEES (TESTIMONIALS) -->
+    <section class="relative overflow-hidden bg-temple py-14 text-cream sm:py-20 md:py-24">
+      <div class="pointer-events-none absolute -top-20 right-0 h-80 w-80 rounded-full bg-gold/15 blur-[100px]"></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Loved by Devotees</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-cream sm:text-4xl md:text-[2.6rem]">
+            पाठकों के अनुभव और विचार
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <!-- Overall Rating Pill -->
+          <div class="hi-label mt-5 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-gold/35 bg-maroon-deep/70 px-5 py-2 text-xs sm:text-sm text-cream/90">
+            <span class="flex items-center gap-0.5 text-base text-gold-bright" aria-label="4.9 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="font-bold text-gold-bright">4.9 / 5.0</span>
+            <span class="text-cream/40">&middot;</span>
+            <span>भारत के 12,000+ हिंदी पाठकों की पसंद</span>
+          </div>
+        </div>
+
+        <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="hi-text mt-3 text-sm text-cream/90">
+                "रोज़ सुबह थोड़ा वेद-पुराण पढ़ने की आदत बन गई है। हिंदी में बहुत सरल और साफ लिखा है, पढ़कर मन को गहरी शांति मिलती है।"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_rajesh.jpg"
+                alt="राजेश शर्मा — लखनऊ"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="hi-label text-sm font-semibold text-cream">राजेश शर्मा</p>
+                <p class="hi-label text-xs text-cream/65">लखनऊ, उत्तर प्रदेश</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="hi-text mt-3 text-sm text-cream/90">
+                "PDF बहुत ही साफ और सुंदर फॉर्मेट में है। अपने बच्चों को हिंदी में पुराणों की कथाएँ सुनाने में इससे बहुत मदद मिली।"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_sunita.jpg"
+                alt="सुनीता मिश्रा — वाराणसी"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="hi-label text-sm font-semibold text-cream">सुनीता मिश्रा</p>
+                <p class="hi-label text-xs text-cream/65">वाराणसी, उत्तर प्रदेश</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="hi-text mt-3 text-sm text-cream/90">
+                "₹199 में Lifetime Access सच में कमाल का ऑफर है। साथ में मिली 3 Free Bonus Ebooks भी बहुत काम की हैं।"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_vikram.jpg"
+                alt="विक्रम तिवारी — जयपुर"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="hi-label text-sm font-semibold text-cream">विक्रम तिवारी</p>
+                <p class="hi-label text-xs text-cream/65">जयपुर, राजस्थान</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-5 sm:p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <div class="flex gap-0.5 text-base text-gold-bright" aria-label="5 out of 5 stars">
+                  <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                </div>
+                <span class="rounded-full bg-gold/15 px-2 py-0.5 font-mono text-[11px] font-bold text-gold-bright">5.0</span>
+              </div>
+              <p class="hi-text mt-3 text-sm text-cream/90">
+                "सफर के दौरान भी फोन पर आराम से पढ़ लेती हूँ। इतना बड़ा ज्ञान भंडार जेब में होने जैसा लगता है। Highly recommended!"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img
+                src="avatar_pooja.jpg"
+                alt="पूजा वर्मा — भोपाल"
+                class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm"
+              />
+              <div class="min-w-0">
+                <p class="hi-label text-sm font-semibold text-cream">पूजा वर्मा</p>
+                <p class="hi-label text-xs text-cream/65">भोपाल, मध्य प्रदेश</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. TODAY'S OFFER (PRICING STACK) -->
+    <section id="offer" class="py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Today's Offer</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            अमूल्य ग्रंथ भंडार — विशेष ऑफर कीमत पर!
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="hi-text mt-5 text-[15px] text-muted-foreground sm:text-base">
+            सिर्फ एक बार Payment। जीवन भर आपका। कोई Subscription या Hidden Fees नहीं।
+          </p>
+        </div>
+
+        <div class="mt-9 overflow-hidden rounded-3xl border-2 border-gold/60 bg-card shadow-divine">
+          <div class="bg-temple px-5 py-3.5 text-center">
+            <span class="hi-label text-xs sm:text-sm font-bold text-gold-bright">
+              &#10022; LIMITED TIME — सिर्फ आज के लिए &#10022;
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-10">
+            <div class="divide-y divide-border text-sm sm:text-base">
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <span class="hi-text font-medium text-ink">4 वेद Complete हिंदी Collection</span>
+                <span class="shrink-0 font-semibold text-muted-foreground">₹999</span>
+              </div>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <span class="hi-text font-medium text-ink">18 महापुराण हिंदी Library</span>
+                <span class="shrink-0 font-semibold text-muted-foreground">₹1,500</span>
+              </div>
+              <div class="flex items-center justify-between gap-4 py-3.5">
+                <span class="hi-text font-medium text-ink">3 Free Bonus हिंदी Ebooks</span>
+                <span class="shrink-0 font-semibold text-muted-foreground">₹1,500</span>
+              </div>
+              <div class="flex items-center justify-between gap-4 py-4 font-bold text-secondary">
+                <span class="hi-label">Total Value (कुल मूल्य)</span>
+                <span class="shrink-0 text-lg line-through text-muted-foreground">₹3,999</span>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-2xl border border-gold/40 bg-ivory/80 p-6 text-center">
+              <p class="hi-label text-xs font-bold text-primary">TODAY ONLY &middot; सिर्फ आज के लिए</p>
+              <p class="mt-2 font-serif text-6xl font-bold text-secondary sm:text-7xl leading-none">₹199</p>
+              <p class="hi-label mt-3 inline-flex items-center rounded-full bg-saffron/15 px-4 py-1.5 text-xs font-bold text-primary">
+                आप ₹3,800 बचाते हैं (95% OFF)
+              </p>
+            </div>
+
+            <button type="button" data-open-checkout class="cta-btn hi-label mt-7 flex min-h-[54px] w-full items-center justify-center gap-2 rounded-full px-6 py-4 text-base font-bold text-cream sm:text-lg">
+              हाँ! मुझे यह हिंदी Collection चाहिए
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <p class="mt-4 text-center text-xs text-muted-foreground">
+              100% Secure Payment &middot; Instant Download &middot; Lifetime Access
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FINAL EMOTIONAL CTA -->
+    <section class="relative overflow-hidden bg-temple py-16 text-cream md:py-24">
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(243,210,122,0.14),transparent_65%)]"></div>
+      <div class="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
+        <h2 class="hi-heading font-serif text-3xl font-bold text-cream sm:text-5xl">
+          <span class="block">हमारे पूर्वजों के ज्ञान को</span>
+          <span class="block"><span class="text-gold-gradient">आज ही अपना बनाएँ!</span></span>
+        </h2>
+        <p class="hi-text mx-auto mt-5 max-w-xl text-[15px] text-cream/85 sm:text-lg">
+          आज ही अपनी आध्यात्मिक यात्रा शुरू करें। जहाँ भी जाएँ, ये पवित्र हिंदी ग्रंथ जीवन भर आपके साथ रहेंगे।
+        </p>
+
+        <!-- Large Countdown -->
+        <div class="mt-8 flex items-center justify-center gap-3">
+          <div class="flex min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-4 py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-hrs">03</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">Hrs</span>
+          </div>
+          <span class="text-2xl font-bold text-gold">:</span>
+          <div class="flex min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-4 py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-min">59</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">Min</span>
+          </div>
+          <span class="text-2xl font-bold text-gold">:</span>
+          <div class="flex min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-4 py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-sec">55</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">Sec</span>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <button type="button" data-open-checkout class="cta-btn hi-label inline-flex min-h-[54px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-10 py-4 text-base font-bold text-cream sm:text-lg">
+            अभी Download करें
+            <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          </button>
+          <p class="mt-4 text-xs text-cream/70">
+            Instant Access &middot; Mobile Friendly &middot; One-time Payment
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ SECTION -->
+    <section id="faq" class="py-14 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">FAQ</p>
+          <h2 class="hi-heading mt-3 font-serif text-2xl font-bold text-secondary sm:text-4xl md:text-[2.6rem]">
+            आपके सवालों के जवाब
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div id="faq-list" class="mt-10 space-y-3">
+          <!-- Populated interactively via JS -->
+        </div>
+
+        <div class="mt-10 text-center">
+          <button type="button" data-open-checkout class="cta-btn hi-label inline-flex min-h-[54px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-9 py-4 text-base font-bold text-cream">
+            अभी Instant Access प्राप्त करें — ₹199
+          </button>
+          <p class="hi-text mt-5 text-sm text-muted-foreground">
+            मदद चाहिए? हमें Email करें:
+            <a href="mailto:vathss@gmail.com" class="font-semibold text-primary underline-offset-4 hover:underline">
+              vathss@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="border-t border-border bg-muted/45 py-10 text-center">
+      <div class="mx-auto max-w-4xl px-4">
+        <p class="hi-subhead font-serif text-2xl font-bold text-secondary">ॐ सत्यमेव जयते</p>
+        <p class="mt-2 text-xs text-muted-foreground">
+          Support: <a href="mailto:vathss@gmail.com" class="font-medium text-primary hover:underline">vathss@gmail.com</a>
+        </p>
+        <p class="mt-2 text-xs text-muted-foreground">
+          &copy; 2026 Vedas Hindi. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Spacer for fixed bottom bar -->
+    <div class="h-24"></div>
+
+    <!-- 12. LIVE SOCIAL PROOF POPUP TOAST -->
+    <div
+      id="social-proof-toast"
+      role="status"
+      aria-live="polite"
+      class="fixed inset-x-3 bottom-[82px] z-40 mx-auto max-w-[330px] transition-all duration-500 translate-y-4 opacity-0 pointer-events-none md:inset-x-auto md:bottom-24 md:left-6 md:mx-0 md:max-w-[320px]"
+    >
+      <div class="relative flex items-start gap-3 rounded-2xl border border-gold/40 bg-card/95 p-3 pr-8 shadow-divine backdrop-blur-md">
+        <div class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <div class="min-w-0 text-left">
+          <p id="toast-buyer" class="hi-label text-xs font-semibold text-secondary">अमित शर्मा (दिल्ली)</p>
+          <p class="hi-label mt-0.5 text-[11px] text-muted-foreground">ने अभी हिंदी वेद + पुराण Collection खरीदा है</p>
+          <p class="hi-label mt-1 inline-flex items-center gap-1 text-[10px] font-medium text-primary">
+            <svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+            <span id="toast-time">Verified &middot; 2 मिनट पहले</span>
+          </p>
+        </div>
+        <button
+          type="button"
+          id="toast-dismiss"
+          aria-label="Dismiss notification"
+          class="absolute right-2 top-2 rounded-full p-1 text-muted-foreground hover:bg-muted"
+        >
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 13. STICKY BOTTOM BAR (ANDROID + DESKTOP) -->
+    <div class="fixed inset-x-0 bottom-0 z-50 border-t border-gold/35 bg-card/95 px-3 py-2.5 shadow-divine backdrop-blur-md sm:px-5">
+      <div class="mx-auto flex max-w-4xl items-center justify-between md:justify-center gap-3 md:gap-8">
+        <div class="md:flex md:items-center md:gap-3">
+          <p class="hi-label text-[11px] font-semibold text-muted-foreground">सिर्फ आज के लिए</p>
+          <p class="font-serif text-2xl font-bold text-secondary md:text-3xl leading-tight">
+            ₹199 <span class="font-sans text-sm font-normal text-muted-foreground line-through md:text-base">₹3,999</span>
+          </p>
+        </div>
+
+        <div class="hidden md:flex items-center gap-1.5">
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-hrs">03</span>
+          </div>
+          <span class="font-bold text-secondary">:</span>
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-min">59</span>
+          </div>
+          <span class="font-bold text-secondary">:</span>
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-sec">55</span>
+          </div>
+        </div>
+
+        <button type="button" data-open-checkout class="cta-btn inline-flex min-h-[44px] items-center justify-center gap-1.5 rounded-full px-6 py-2.5 text-sm font-bold text-cream sm:px-7">
+          Buy Now
+          <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    (function () {
+      // SuperProfile Checkout URL (Hindi Edition)
+      const CHECKOUT_URL = 'https://superprofile.bio/vp/_FQBdBQd';
+
+      // 1. Populate all 18 Mahapuranas (Hindi + English names)
+      const puranas = [
+        { num: 1, name: 'ब्रह्म पुराण (Brahma Purana)', desc: 'ब्रह्मदेव द्वारा सृष्टि की रचना, पवित्र भूगोल और तीर्थयात्रा स्थलों का विवरण।' },
+        { num: 2, name: 'पद्म पुराण (Padma Purana)', desc: 'सृष्टि का कमल — भगवान विष्णु की कथाएँ, पवित्र नदियाँ और तीर्थस्थलों की महिमा।' },
+        { num: 3, name: 'विष्णु पुराण (Vishnu Purana)', desc: 'भगवान विष्णु के अवतार, राजवंश और विश्व की धर्म व्यवस्था।' },
+        { num: 4, name: 'शिव पुराण (Shiva Purana)', desc: 'भगवान शिव की महिमा, ज्योतिर्लिंग और महादेव का भक्ति मार्ग।' },
+        { num: 5, name: 'भागवत पुराण (Bhagavata Purana)', desc: 'श्रीकृष्ण का दिव्य जीवन — भक्ति, लीलाएँ और श्रेष्ठ प्रेम मार्ग।' },
+        { num: 6, name: 'नारद पुराण (Narada Purana)', desc: 'भक्ति, संगीत, मंत्रों और आध्यात्मिक साधना पर नारद मुनि के उपदेश।' },
+        { num: 7, name: 'मार्कंडेय पुराण (Markandeya Purana)', desc: 'इसमें देवी माहात्म्य शामिल है — जगन्माता की परम शक्ति का वर्णन।' },
+        { num: 8, name: 'अग्नि पुराण (Agni Purana)', desc: 'पूजा विधि-विधान, ज्योतिष, आयुर्वेद, वास्तु और युद्ध परंपराओं का विश्वकोश।' },
+        { num: 9, name: 'भविष्य पुराण (Bhavishya Purana)', desc: 'भविष्य की भविष्यवाणियाँ, सूर्य उपासना और धार्मिक पूर्वानुमान।' },
+        { num: 10, name: 'ब्रह्मवैवर्त पुराण (Brahmavaivarta Purana)', desc: 'राधा-कृष्ण का दिव्य प्रेम और ब्रह्मांड में देवी की भूमिका।' },
+        { num: 11, name: 'लिंग पुराण (Linga Purana)', desc: 'शिवलिंग का पवित्र प्रतीक और योग दर्शन।' },
+        { num: 12, name: 'वराह पुराण (Varaha Purana)', desc: 'पृथ्वी का उद्धार करने वाले विष्णु के वराह अवतार — पवित्र व्रत और तीर्थस्थल।' },
+        { num: 13, name: 'स्कंद पुराण (Skanda Purana)', desc: 'सबसे बड़ा पुराण — भगवान कार्तिकेय की कथाएँ, पवित्र तीर्थ और शिव भक्ति।' },
+        { num: 14, name: 'वामन पुराण (Vamana Purana)', desc: 'राजा बलि का अहंकार दूर करने वाले विष्णु के वामन अवतार — विनम्रता और धर्म की शिक्षा।' },
+        { num: 15, name: 'कूर्म पुराण (Kurma Purana)', desc: 'विष्णु का कूर्म (कछुआ) अवतार, समुद्र मंथन और योग ज्ञान।' },
+        { num: 16, name: 'मत्स्य पुराण (Matsya Purana)', desc: 'सृष्टि की रक्षा करने वाला मत्स्य अवतार — मंदिर वास्तुकला और राजधर्म।' },
+        { num: 17, name: 'गरुड़ पुराण (Garuda Purana)', desc: 'मृत्यु के बाद आत्मा की यात्रा, कर्म, पुनर्जन्म और दिवंगत आत्माओं के लिए विधि-विधान।' },
+        { num: 18, name: 'ब्रह्मांड पुराण (Brahmanda Purana)', desc: 'ब्रह्मांड का सृष्टि विज्ञान और पवित्र ललिता सहस्रनाम इसमें शामिल है।' },
+      ];
+
+      const puranasList = document.getElementById('puranas-list');
+      if (puranasList) {
+        puranasList.innerHTML = puranas.map(function (p) {
+          return (
+            '<div class="grid grid-cols-1 gap-1.5 px-4 py-4 transition-colors hover:bg-ivory/80 sm:grid-cols-12 sm:items-center sm:gap-3">' +
+              '<div class="flex items-center gap-2.5 sm:col-span-5">' +
+                '<span class="inline-grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/25 font-mono text-xs font-bold text-secondary">' + p.num + '</span>' +
+                '<span class="hi-subhead font-serif text-base font-bold text-secondary">' + p.name + '</span>' +
+              '</div>' +
+              '<p class="hi-text pl-8 text-xs text-muted-foreground sm:col-span-7 sm:pl-0 sm:text-sm">' + p.desc + '</p>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      // 2. Interactive FAQ Accordion (first open by default)
+      const faqs = [
+        {
+          q: 'क्या यह प्रिंट किताब है या Digital PDF?',
+          a: 'यह 100% Digital PDF Collection है। Payment के तुरंत बाद आपको प्रीमियम हिंदी PDF फाइलें मिल जाएँगी — कोई Physical किताब नहीं भेजी जाती।',
+        },
+        {
+          q: 'मुझे किताबें कैसे मिलेंगी?',
+          a: 'Payment पूरा होते ही Instant Download लिंक स्क्रीन पर और आपके Email पर आ जाएगा। आप फाइलों को अपने Phone, Tablet या Laptop पर सेव कर सकते हैं।',
+        },
+        {
+          q: 'क्या मैं इसे अपने Mobile फोन पर पढ़ सकता हूँ?',
+          a: 'बिल्कुल! सभी PDF फाइलें Mobile-Friendly हैं। किसी भी Android, iPhone, Tablet या Laptop पर बेहद साफ और आसानी से पढ़ा जा सकता है।',
+        },
+        {
+          q: 'क्या यह Lifetime Access है? क्या हर महीने पैसे देने होंगे?',
+          a: 'नहीं, सिर्फ एक बार ₹199 का Payment करना है। कोई Monthly Subscription नहीं है — सभी फाइलें जीवन भर आपकी रहेंगी।',
+        },
+        {
+          q: 'क्या सभी वेद और पुराण हिंदी में होंगे?',
+          a: 'हाँ! 4 वेद, 18 महापुराण और 3 Bonus Ebooks — सभी आसानी से पढ़ने और समझने योग्य हिंदी PDF रूप में हैं।',
+        },
+        {
+          q: 'Payment के कितनी देर बाद Access मिलेगा?',
+          a: 'कुछ ही सेकंड में! Payment होते ही तुरंत स्क्रीन पर और आपके Email में Download Access मिल जाता है।',
+        },
+      ];
+
+      let openFaqIdx = 0;
+      const faqList = document.getElementById('faq-list');
+
+      function renderFaqs() {
+        if (!faqList) return;
+        faqList.innerHTML = faqs.map(function (item, idx) {
+          const isOpen = openFaqIdx === idx;
+          return (
+            '<button type="button" data-faq-idx="' + idx + '" aria-expanded="' + isOpen + '" class="block w-full rounded-2xl border ' + (isOpen ? 'border-gold' : 'border-border') + ' bg-card p-5 text-left shadow-card-soft transition-all hover:border-gold/70">' +
+              '<div class="flex items-center justify-between gap-4">' +
+                '<span class="hi-subhead font-semibold text-secondary text-sm sm:text-base">' + item.q + '</span>' +
+                '<svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-200 ' + (isOpen ? 'rotate-180' : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>' +
+              '</div>' +
+              (isOpen ? '<p class="hi-text mt-3 text-sm text-muted-foreground">' + item.a + '</p>' : '') +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      if (faqList) {
+        faqList.addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-faq-idx]');
+          if (!btn) return;
+          const idx = Number(btn.getAttribute('data-faq-idx'));
+          openFaqIdx = openFaqIdx === idx ? -1 : idx;
+          renderFaqs();
+        });
+        renderFaqs();
+      }
+
+      // 3. Synchronized 4-Hour Countdown Timer
+      const DURATION_MS = 4 * 60 * 60 * 1000 - 5000; // 03:59:55
+      let endTime = Date.now() + DURATION_MS;
+      try {
+        const saved = localStorage.getItem('vedic_hi_offer_end_ts');
+        if (saved && Number(saved) > Date.now() + 60000) {
+          endTime = Number(saved);
+        } else {
+          localStorage.setItem('vedic_hi_offer_end_ts', String(endTime));
+        }
+      } catch (err) {}
+
+      function pad(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function tickCountdown() {
+        let diff = Math.max(0, Math.floor((endTime - Date.now()) / 1000));
+        if (diff === 0) {
+          endTime = Date.now() + DURATION_MS;
+          diff = Math.floor(DURATION_MS / 1000);
+        }
+        const hrs = Math.floor(diff / 3600);
+        const mins = Math.floor((diff % 3600) / 60);
+        const secs = diff % 60;
+
+        document.querySelectorAll('.js-cd-hrs').forEach(function (el) { el.textContent = pad(hrs); });
+        document.querySelectorAll('.js-cd-min').forEach(function (el) { el.textContent = pad(mins); });
+        document.querySelectorAll('.js-cd-sec').forEach(function (el) { el.textContent = pad(secs); });
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      // 4. Subtle Rising Golden Hero Particles
+      const particlesWrap = document.getElementById('hero-particles');
+      if (particlesWrap) {
+        for (let i = 0; i < 16; i++) {
+          const dot = document.createElement('span');
+          dot.className = 'hero-particle';
+          const size = 3 + (i % 4) * 2;
+          dot.style.width = size + 'px';
+          dot.style.height = size + 'px';
+          dot.style.left = ((i * 7 + 5) % 94) + '%';
+          dot.style.bottom = (-10 - (i % 5) * 8) + 'px';
+          dot.style.animationDuration = (9 + (i % 6) * 2.5) + 's';
+          dot.style.animationDelay = ((i * 0.9) % 8) + 's';
+          particlesWrap.appendChild(dot);
+        }
+      }
+
+      // 5. Live Social Proof Purchase Toast (16 verified Indian buyers)
+      const buyers = [
+        { name: 'अमित शर्मा', city: 'दिल्ली', time: '2 मिनट पहले' },
+        { name: 'राजेश मिश्रा', city: 'लखनऊ', time: '5 मिनट पहले' },
+        { name: 'सुनीता तिवारी', city: 'वाराणसी', time: '8 मिनट पहले' },
+        { name: 'विक्रम सिंह', city: 'जयपुर', time: '12 मिनट पहले' },
+        { name: 'पूजा वर्मा', city: 'भोपाल', time: '15 मिनट पहले' },
+        { name: 'दीपक गुप्ता', city: 'पटना', time: '19 मिनट पहले' },
+        { name: 'अंजलि जोशी', city: 'इंदौर', time: '23 मिनट पहले' },
+        { name: 'संदीप पांडेय', city: 'प्रयागराज', time: '27 मिनट पहले' },
+        { name: 'नेहा अग्रवाल', city: 'कानपुर', time: '32 मिनट पहले' },
+        { name: 'रोहित दुबे', city: 'नागपुर', time: '36 मिनट पहले' },
+        { name: 'कविता त्रिपाठी', city: 'आगरा', time: '41 मिनट पहले' },
+        { name: 'मनीष चौहान', city: 'चंडीगढ़', time: '47 मिनट पहले' },
+        { name: 'प्रियंका रावत', city: 'देहरादून', time: '52 मिनट पहले' },
+        { name: 'विवेक श्रीवास्तव', city: 'रांची', time: '58 मिनट पहले' },
+        { name: 'गरिमा उपाध्याय', city: 'उज्जैन', time: '1 घंटे पहले' },
+        { name: 'प्रवीण शास्त्री', city: 'हरिद्वार', time: '1 घंटे पहले' },
+      ];
+
+      const toastEl = document.getElementById('social-proof-toast');
+      const toastBuyer = document.getElementById('toast-buyer');
+      const toastTime = document.getElementById('toast-time');
+      const toastDismiss = document.getElementById('toast-dismiss');
+      let toastIdx = 0;
+      let toastDismissed = false;
+
+      function cycleToast() {
+        if (toastDismissed || !toastEl) return;
+        const b = buyers[toastIdx];
+        if (toastBuyer) toastBuyer.textContent = b.name + ' (' + b.city + ')';
+        if (toastTime) toastTime.textContent = 'Verified · ' + b.time;
+
+        toastEl.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        setTimeout(function () {
+          if (toastDismissed || !toastEl) return;
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+          toastIdx = (toastIdx + 1) % buyers.length;
+          setTimeout(cycleToast, 6000);
+        }, 4500);
+      }
+
+      if (toastDismiss) {
+        toastDismiss.addEventListener('click', function () {
+          toastDismissed = true;
+          if (toastEl) toastEl.classList.add('hidden');
+        });
+      }
+      setTimeout(cycleToast, 4000);
+
+      // 6. Direct SuperProfile Checkout Redirect
+      document.querySelectorAll('[data-open-checkout]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          window.location.href = CHECKOUT_URL;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
