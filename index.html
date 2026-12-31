@@ -206,6 +206,19 @@
       animation: particleRise linear infinite;
     }
 
+    @keyframes barShimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(220%); }
+    }
+    .bar-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+      animation: barShimmer 2.6s ease-in-out infinite;
+    }
+
     .sacred-divider {
       height: 1px;
       width: 8rem;
@@ -324,6 +337,55 @@
               <span class="hi-text">Payment के तुरंत बाद Instant Download मिलेगा</span>
             </li>
           </ul>
+
+          <!-- Live Demand & Verified Buyer Social Proof Card -->
+          <div class="mx-auto mt-5 max-w-xl overflow-hidden rounded-2xl border border-gold/40 bg-gradient-to-br from-[#3D140F]/95 via-[#2C0E0A]/95 to-[#220A07]/95 p-3.5 sm:p-4 text-left shadow-[0_14px_34px_-12px_rgba(0,0,0,0.65)] backdrop-blur-md lg:mx-0">
+            <div class="flex flex-wrap items-center justify-between gap-2.5">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="flex -space-x-2 shrink-0">
+                  <img src="avatar_rajesh.jpg" alt="Verified reader" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                  <img src="avatar_pooja.jpg" alt="Verified reader" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                  <img src="avatar_vikram.jpg" alt="Verified reader" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                  <img src="avatar_sunita.jpg" alt="Verified reader" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                </div>
+                <div class="leading-tight min-w-0">
+                  <div class="hi-label flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-cream">
+                    <span class="relative flex h-2 w-2 shrink-0">
+                      <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                      <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+                    </span>
+                    <span><strong class="js-live-viewers font-bold text-white">24</strong> पाठक अभी देख रहे हैं</span>
+                  </div>
+                  <div class="mt-0.5 flex items-center gap-1 text-[11px] text-gold-bright/90">
+                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="font-semibold text-cream/85">4.9/5</span>
+                    <span class="hi-label text-cream/65">&middot; 1,240+ भारतीय परिवार</span>
+                  </div>
+                </div>
+              </div>
+              <span class="hi-label inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-saffron/20 px-2.5 py-1 text-[11px] font-bold text-gold-bright whitespace-nowrap">
+                <svg class="h-3.5 w-3.5 text-gold-bright shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+                <span>पिछले 1 घंटे में <strong class="js-hourly-sales text-white">9</strong> ऑर्डर</span>
+              </span>
+            </div>
+            <div class="mt-2.5 flex items-center gap-2 rounded-xl border border-gold/15 bg-black/25 px-2.5 py-1.5 text-[11px] sm:text-xs text-cream/85">
+              <span class="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-emerald-500/20 text-emerald-300">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span id="hero-live-ticker" class="hi-label truncate transition-opacity duration-300">
+                <strong class="text-gold-bright font-semibold">अमित शर्मा</strong> (दिल्ली) ने अभी डाउनलोड किया &middot; <span class="text-cream/60">2m पहले</span>
+              </span>
+            </div>
+            <div class="mt-2.5">
+              <div class="hi-label flex items-center justify-between gap-2 text-[11px] sm:text-xs leading-snug">
+                <span class="text-cream/75">आज का ₹199 ऑफर बैच: <strong class="js-batch-pct text-gold-bright font-bold">87% बुक हो चुका</strong></span>
+                <span class="font-bold text-emerald-300 whitespace-nowrap">सिर्फ <span class="js-copies-left">13</span> कॉपी बाकी</span>
+              </div>
+              <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-cream/15">
+                <div class="js-batch-bar bar-shimmer relative h-full w-[87%] overflow-hidden rounded-full bg-gradient-to-r from-saffron via-gold-bright to-emerald-400 transition-all duration-700"></div>
+              </div>
+            </div>
+          </div>
 
           <!-- CTA + Price Pill -->
           <div class="mt-7 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
@@ -998,30 +1060,33 @@
     <!-- Spacer for fixed bottom bar -->
     <div class="h-24"></div>
 
-    <!-- 12. LIVE SOCIAL PROOF POPUP TOAST -->
+    <!-- 12. LIVE SOCIAL PROOF POPUP TOAST (Sleek Top Pill on Mobile / Bottom-Left on Desktop) -->
     <div
       id="social-proof-toast"
       role="status"
       aria-live="polite"
-      class="fixed inset-x-3 bottom-[82px] z-40 mx-auto max-w-[330px] transition-all duration-500 translate-y-4 opacity-0 pointer-events-none md:inset-x-auto md:bottom-24 md:left-6 md:mx-0 md:max-w-[320px]"
+      class="fixed inset-x-3 top-[50px] z-40 mx-auto max-w-[332px] transition-all duration-500 -translate-y-3 opacity-0 pointer-events-none md:inset-x-auto md:top-auto md:bottom-24 md:left-6 md:mx-0 md:max-w-[320px] md:translate-y-4"
     >
-      <div class="relative flex items-start gap-3 rounded-2xl border border-gold/40 bg-card/95 p-3 pr-8 shadow-divine backdrop-blur-md">
-        <div class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <div class="relative flex items-center gap-2.5 rounded-full border border-gold/55 bg-[#2A0D09]/92 px-3 py-2 pr-8 text-cream shadow-[0_12px_30px_-8px_rgba(0,0,0,0.6)] backdrop-blur-md md:rounded-2xl md:px-3.5 md:py-2.5">
+        <div class="relative grid h-8 w-8 shrink-0 place-items-center rounded-full border border-gold/50 bg-gradient-to-br from-saffron/30 to-gold/20 text-gold-bright">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M20 6 9 17l-5-5"/></svg>
+          <span class="absolute -right-0.5 -top-0.5 flex h-2.5 w-2.5">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400 ring-2 ring-[#2A0D09]"></span>
+          </span>
         </div>
-        <div class="min-w-0 text-left">
-          <p id="toast-buyer" class="hi-label text-xs font-semibold text-secondary">अमित शर्मा (दिल्ली)</p>
-          <p class="hi-label mt-0.5 text-[11px] text-muted-foreground">ने अभी हिंदी वेद + पुराण Collection खरीदा है</p>
-          <p class="hi-label mt-1 inline-flex items-center gap-1 text-[10px] font-medium text-primary">
-            <svg class="h-3 w-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
-            <span id="toast-time">Verified &middot; 2 मिनट पहले</span>
-          </p>
+        <div class="min-w-0 flex-1 text-left leading-tight">
+          <div class="flex items-center gap-1.5">
+            <p id="toast-buyer" class="hi-label truncate text-[12px] font-bold text-gold-bright">अमित शर्मा (दिल्ली)</p>
+            <span id="toast-time" class="shrink-0 text-[10px] font-medium text-emerald-300">&middot; 2m पहले</span>
+          </div>
+          <p class="hi-label mt-0.5 truncate text-[11px] text-cream/90">ने अभी हिंदी वेद + पुराण PDF खरीदा</p>
         </div>
         <button
           type="button"
           id="toast-dismiss"
           aria-label="Dismiss notification"
-          class="absolute right-2 top-2 rounded-full p-1 text-muted-foreground hover:bg-muted"
+          class="pointer-events-auto absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-1 text-cream/65 hover:bg-white/10 hover:text-white"
         >
           <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
         </button>
@@ -1242,18 +1307,18 @@
         if (toastDismissed || !toastEl) return;
         const b = buyers[toastIdx];
         if (toastBuyer) toastBuyer.textContent = b.name + ' (' + b.city + ')';
-        if (toastTime) toastTime.textContent = 'Verified · ' + b.time;
+        if (toastTime) toastTime.textContent = '· ' + b.time;
 
-        toastEl.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
-        toastEl.classList.add('opacity-100', 'translate-y-0');
+        toastEl.classList.remove('opacity-0', '-translate-y-3', 'md:translate-y-4', 'pointer-events-none');
+        toastEl.classList.add('opacity-100', 'translate-y-0', 'md:translate-y-0');
 
         setTimeout(function () {
           if (toastDismissed || !toastEl) return;
-          toastEl.classList.remove('opacity-100', 'translate-y-0');
-          toastEl.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+          toastEl.classList.remove('opacity-100', 'translate-y-0', 'md:translate-y-0');
+          toastEl.classList.add('opacity-0', '-translate-y-3', 'md:translate-y-4', 'pointer-events-none');
           toastIdx = (toastIdx + 1) % buyers.length;
-          setTimeout(cycleToast, 6000);
-        }, 4500);
+          setTimeout(cycleToast, 10000);
+        }, 3800);
       }
 
       if (toastDismiss) {
@@ -1262,7 +1327,52 @@
           if (toastEl) toastEl.classList.add('hidden');
         });
       }
-      setTimeout(cycleToast, 4000);
+      setTimeout(cycleToast, 11000);
+
+      // 5b. Dynamic Live Demand Velocity + Hero Verified Activity Micro-Ticker
+      let hourlySales = 9;
+      let liveViewers = 24;
+      let copiesLeft = 13;
+
+      function syncVelocity() {
+        const pct = Math.min(96, Math.max(82, 100 - copiesLeft));
+        document.querySelectorAll('.js-hourly-sales').forEach(function (el) { el.textContent = String(hourlySales); });
+        document.querySelectorAll('.js-live-viewers').forEach(function (el) { el.textContent = String(liveViewers); });
+        document.querySelectorAll('.js-copies-left').forEach(function (el) { el.textContent = String(copiesLeft); });
+        document.querySelectorAll('.js-batch-pct').forEach(function (el) { el.textContent = pct + '% बुक हो चुका'; });
+        document.querySelectorAll('.js-batch-bar').forEach(function (el) { el.style.width = pct + '%'; });
+      }
+      syncVelocity();
+
+      setInterval(function () {
+        const delta = Math.random() > 0.45 ? 1 : -1;
+        liveViewers = Math.min(34, Math.max(19, liveViewers + delta));
+        syncVelocity();
+      }, 9000);
+
+      setInterval(function () {
+        if (hourlySales < 14) {
+          hourlySales += 1;
+          if (copiesLeft > 6) copiesLeft -= 1;
+          syncVelocity();
+        }
+      }, 42000);
+
+      const heroTicker = document.getElementById('hero-live-ticker');
+      const heroTimes = ['2m पहले', '4m पहले', '7m पहले', '11m पहले', '14m पहले', '18m पहले'];
+      let heroTickerIdx = 0;
+      if (heroTicker) {
+        setInterval(function () {
+          heroTickerIdx = (heroTickerIdx + 1) % buyers.length;
+          const b = buyers[heroTickerIdx];
+          const t = heroTimes[heroTickerIdx % heroTimes.length];
+          heroTicker.style.opacity = '0';
+          setTimeout(function () {
+            heroTicker.innerHTML = '<strong class="text-gold-bright font-semibold">' + b.name + '</strong> (' + b.city + ') ने अभी डाउनलोड किया &middot; <span class="text-cream/60">' + t + '</span>';
+            heroTicker.style.opacity = '1';
+          }, 260);
+        }, 5500);
+      }
 
       // 6. Direct SuperProfile Checkout Redirect
       document.querySelectorAll('[data-open-checkout]').forEach(function (btn) {
