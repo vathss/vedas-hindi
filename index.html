@@ -242,23 +242,31 @@
 
   <main class="relative overflow-x-clip">
 
-    <!-- 0. STICKY TOP URGENCY BAR -->
+    <!-- 0. STICKY TOP URGENCY + LIVE SALES BAR -->
     <div class="sticky top-0 z-50 bg-maroon-deep text-cream shadow-divine border-b border-gold/30">
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-3 py-2.5 text-center">
-        <span class="hi-label inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-gold-bright">
-          <svg class="h-4 w-4 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-2.5 sm:gap-x-4 gap-y-1 px-3 py-2 text-center leading-none">
+        <span class="hi-label inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-semibold text-gold-bright whitespace-nowrap">
+          <svg class="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
           </svg>
-          विशेष OFFER समाप्त होने में शेष:
+          ₹199 ऑफर समाप्त होने में
         </span>
 
-        <div class="inline-flex items-center gap-1.5 font-mono text-xs sm:text-sm font-bold tracking-wider text-gold-bright" aria-label="Offer countdown timer">
+        <div class="inline-flex items-center gap-1.5 rounded bg-white/10 px-2 py-1 font-mono text-xs sm:text-sm font-bold leading-none tracking-wider text-gold-bright whitespace-nowrap" aria-label="Offer countdown timer">
           <span class="js-cd-hrs">03</span>
           <span class="text-gold/80">:</span>
           <span class="js-cd-min">59</span>
           <span class="text-gold/80">:</span>
           <span class="js-cd-sec">55</span>
         </div>
+
+        <span class="hi-label hidden sm:inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-950/60 px-3 py-1 text-[11px] font-semibold text-emerald-200">
+          <span class="relative flex h-2 w-2 shrink-0">
+            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+          </span>
+          <span>आज <strong class="js-today-sales font-bold text-white">187</strong>+ बिके &middot; पिछले 1 घंटे में <strong class="js-hourly-sales font-bold text-white">9</strong> ऑर्डर</span>
+        </span>
       </div>
     </div>
 
@@ -275,12 +283,19 @@
 
         <!-- A. HERO BADGES + TITLE (Top on Mobile & Top-Left on Desktop) -->
         <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 text-center lg:text-left lg:self-end">
-          <div class="flex items-center justify-center lg:justify-start">
-            <span class="hi-label inline-flex items-center gap-2 rounded-full border border-gold/45 bg-saffron/20 px-4 py-1.5 text-xs font-semibold text-gold-bright">
+          <div class="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+            <span class="hi-label inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-saffron/20 px-3.5 py-1 text-[11px] sm:text-xs font-semibold text-gold-bright">
               <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
               </svg>
               हिंदी Edition (100% हिंदी PDF)
+            </span>
+            <span class="hi-label inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-950/55 px-3 py-1 text-[11px] sm:text-xs font-semibold text-emerald-200">
+              <span class="relative flex h-2 w-2 shrink-0">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+              </span>
+              <span>14,850+ बिके &middot; आज <strong class="js-today-sales text-white">187</strong>+ ऑर्डर</span>
             </span>
           </div>
 
@@ -358,8 +373,8 @@
                   </div>
                   <div class="mt-0.5 flex items-center gap-1 text-[11px] text-gold-bright/90">
                     <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                    <span class="font-semibold text-cream/85">4.9/5</span>
-                    <span class="hi-label text-cream/65">&middot; 1,240+ भारतीय परिवार</span>
+                    <span class="font-semibold text-cream/90">4.9/5</span>
+                    <span class="hi-label text-cream/70">&middot; 3,420+ रिव्यूज़</span>
                   </div>
                 </div>
               </div>
@@ -368,6 +383,23 @@
                 <span>पिछले 1 घंटे में <strong class="js-hourly-sales text-white">9</strong> ऑर्डर</span>
               </span>
             </div>
+
+            <!-- 3-Stat High-Impact Proof Strip -->
+            <div class="mt-2.5 grid grid-cols-3 gap-2 rounded-xl border border-gold/25 bg-maroon-deep/75 px-2.5 py-2 text-center">
+              <div class="leading-tight">
+                <p class="text-sm sm:text-base font-extrabold text-gold-bright">14,850+</p>
+                <p class="hi-label mt-0.5 text-[10px] sm:text-[11px] text-cream/75">कुल कॉपी बिके</p>
+              </div>
+              <div class="border-x border-gold/20 leading-tight">
+                <p class="text-sm sm:text-base font-extrabold text-emerald-300"><span class="js-today-sales">187</span>+</p>
+                <p class="hi-label mt-0.5 text-[10px] sm:text-[11px] text-cream/75">आज बिके</p>
+              </div>
+              <div class="leading-tight">
+                <p class="text-sm sm:text-base font-extrabold text-white">3,420+</p>
+                <p class="hi-label mt-0.5 text-[10px] sm:text-[11px] text-cream/75">सत्यापित रिव्यूज़</p>
+              </div>
+            </div>
+
             <div class="mt-2.5 flex items-center gap-2 rounded-xl border border-gold/15 bg-black/25 px-2.5 py-1.5 text-[11px] sm:text-xs text-cream/85">
               <span class="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-emerald-500/20 text-emerald-300">
                 <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
@@ -376,6 +408,7 @@
                 <strong class="text-gold-bright font-semibold">अमित शर्मा</strong> (दिल्ली) ने अभी डाउनलोड किया &middot; <span class="text-cream/60">2m पहले</span>
               </span>
             </div>
+
             <div class="mt-2.5">
               <div class="hi-label flex items-center justify-between gap-2 text-[11px] sm:text-xs leading-snug">
                 <span class="text-cream/75">आज का ₹199 ऑफर बैच: <strong class="js-batch-pct text-gold-bright font-bold">87% बुक हो चुका</strong></span>
@@ -932,6 +965,19 @@
             </span>
           </div>
 
+          <!-- Live Velocity Strip -->
+          <div class="hi-label flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 border-b border-border bg-emerald-50 px-4 py-2.5 text-center text-xs font-semibold text-emerald-800">
+            <span class="inline-flex items-center gap-1.5">
+              <span class="relative flex h-2 w-2 shrink-0">
+                <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75"></span>
+                <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+              </span>
+              <span>आज <strong class="js-today-sales">187</strong>+ लोगों ने खरीदा &middot; 1 घंटे में <strong class="js-hourly-sales">9</strong> ऑर्डर</span>
+            </span>
+            <span class="hidden sm:inline text-emerald-400">&bull;</span>
+            <span class="text-emerald-700">₹199 में सिर्फ <strong class="js-copies-left">13</strong> कॉपी बाकी</span>
+          </div>
+
           <div class="p-5 sm:p-10">
             <div class="divide-y divide-border text-sm sm:text-base">
               <div class="flex items-center justify-between gap-4 py-3.5">
@@ -1096,8 +1142,13 @@
     <!-- 13. STICKY BOTTOM BAR (ANDROID + DESKTOP) -->
     <div class="fixed inset-x-0 bottom-0 z-50 border-t border-gold/35 bg-card/95 px-3 py-2.5 shadow-divine backdrop-blur-md sm:px-5">
       <div class="mx-auto flex max-w-4xl items-center justify-between md:justify-center gap-3 md:gap-8">
-        <div class="md:flex md:items-center md:gap-3">
-          <p class="hi-label text-[11px] font-semibold text-muted-foreground">सिर्फ आज के लिए</p>
+        <div class="leading-tight md:flex md:items-center md:gap-3">
+          <div class="flex items-center gap-1.5">
+            <p class="hi-label text-[11px] font-semibold text-muted-foreground">सिर्फ आज के लिए</p>
+            <span class="hi-label hidden sm:inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+              <span class="js-today-sales">187</span>+ आज बिके
+            </span>
+          </div>
           <p class="font-serif text-2xl font-bold text-secondary md:text-3xl leading-tight">
             ₹199 <span class="font-sans text-sm font-normal text-muted-foreground line-through md:text-base">₹3,999</span>
           </p>
@@ -1331,12 +1382,14 @@
 
       // 5b. Dynamic Live Demand Velocity + Hero Verified Activity Micro-Ticker
       let hourlySales = 9;
+      let todaySales = 187;
       let liveViewers = 24;
       let copiesLeft = 13;
 
       function syncVelocity() {
         const pct = Math.min(96, Math.max(82, 100 - copiesLeft));
         document.querySelectorAll('.js-hourly-sales').forEach(function (el) { el.textContent = String(hourlySales); });
+        document.querySelectorAll('.js-today-sales').forEach(function (el) { el.textContent = String(todaySales); });
         document.querySelectorAll('.js-live-viewers').forEach(function (el) { el.textContent = String(liveViewers); });
         document.querySelectorAll('.js-copies-left').forEach(function (el) { el.textContent = String(copiesLeft); });
         document.querySelectorAll('.js-batch-pct').forEach(function (el) { el.textContent = pct + '% बुक हो चुका'; });
@@ -1353,6 +1406,7 @@
       setInterval(function () {
         if (hourlySales < 14) {
           hourlySales += 1;
+          todaySales += 1;
           if (copiesLeft > 6) copiesLeft -= 1;
           syncVelocity();
         }
